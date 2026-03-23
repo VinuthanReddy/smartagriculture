@@ -1,0 +1,61 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #1b5e20, #2e7d32);
+  color: white;
+  padding: 0 24px;
+  height: 64px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-icon { font-size: 1.6rem; }
+
+.brand-text {
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.farmer-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.farmer-avatar { font-size: 1.6rem; }
+
+.farmer-name {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.farmer-location {
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+
+.navbar .btn-secondary {
+  background: rgba(255,255,255,0.15);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+.navbar .btn-secondary:hover {
+  background: rgba(255,255,255,0.25);
+}
